@@ -1,0 +1,4 @@
+.vscode
+.env
+qdrant_storage
+~$*
