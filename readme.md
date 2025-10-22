@@ -80,6 +80,6 @@ Example JSON payload for visualization:
 - Paste this JSON in the Try Me! section of the Qdrant Dashboard under your collection.
 
 
-![img/visualisation-with-desc.png]
+![](img/visualisation-with-desc.png)
 
 Each point represents a requirement and is colored by its assigned domain.
