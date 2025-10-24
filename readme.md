@@ -4,6 +4,7 @@ This repository contains the EarlyBird breakfast delivery requirements and a pip
 
 ## Project Structure
 
+```
 .
 ├── .env                          # Environment variables (OpenAI API key, Qdrant URL)
 ├── requirements.json             # JSON file with 44 EarlyBird requirements
@@ -11,24 +12,31 @@ This repository contains the EarlyBird breakfast delivery requirements and a pip
 ├── upload_embeddings_with_desc.py # Script to upload requirements with domain descriptions
 ├── readme.md                     # This file
 └── qdrant_storage/               # Local storage for Qdrant
+```
 
 ##  Setup
 
-1.	Create a Python virtual environment:
+1. Start Qdrant-instance for storing vectors:
+
+```bash
+docker run -p 6333:6333 -p 6334:6334 -v "$(pwd)/qdrant_storage:/qdrant/storage:z" qdrant/qdrant
+```
+
+2.	Create a Python virtual environment:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-2.	Install dependencies:
+3.	Install dependencies:
 
 ```bash
 pip install --upgrade pip
 pip install openai qdrant-client tqdm numpy python-dotenv
 ```
 
-3.	Create .env with:
+4.	Create .env with:
 
 ```md
 OPENAI_API_KEY=sk-your-openai-key
